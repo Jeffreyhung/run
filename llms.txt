@@ -1,0 +1,8 @@
+# Half Marathon Training Plan
+
+> A personal 51-week half marathon training plan (2026-08-03 to race day 2027-07-25), built around weekend pickleball. The main page renders with JavaScript; use the Markdown copy below instead.
+
+## Content
+
+- [Full plan in Markdown](https://run.dante.tw/plan.md): every week and day with ISO dates, session types, weekly volume, phase overview, and the training guide
+- [Interactive page](https://run.dante.tw/): the same plan as a web app (requires JavaScript)
