@@ -286,50 +286,52 @@ Note: Cutback week.
 
 #### Week 19 — 2026-12-07 to 2026-12-13
 
-Volume: 21 mi · Runs: 4 · Longest run: 8 mi
-Note: Add a 4th day (all easy). Frequency > any single hard session.
+Volume: 20 mi · Runs: 3 · Longest run: 11 mi
+Note: Long run stretched to 11 mi as the stepping stone to the Christmas half; Friday dropped to absorb it. Stay under 150 bpm and rehearse fueling (gel at ~40 and ~80 min).
 
-- Mon 2026-12-07: Easy 4 mi [easy run]
-- Tue 2026-12-08: Rest [rest]
-- Wed 2026-12-09: Easy 4 mi + strides [easy run]
-- Thu 2026-12-10: Long 8 mi [long run]
-- Fri 2026-12-11: Easy 5 mi [easy run]
+- Mon 2026-12-07: Easy 5 mi [easy run]
+- Tue 2026-12-08: Easy 4 mi + strides [easy run]
+- Wed 2026-12-09: Rest [rest]
+- Thu 2026-12-10: Long 11 mi (HR <150) [long run]
+- Fri 2026-12-11: Rest [rest]
 - Sat 2026-12-12: Pickleball 2.5h [court sport]
 - Sun 2026-12-13: Pickleball 2.5h [court sport]
 
 #### Week 20 — 2026-12-14 to 2026-12-20
 
-Volume: 21.5 mi · Runs: 4 · Longest run: 8.5 mi
+Volume: 20 mi · Runs: 4 · Longest run: 7 mi
+Note: Absorb the 11-miler: shorter long run so you arrive fresh for the half. If soreness from the 11 lasted more than 3 days, push the half back a week.
 
 - Mon 2026-12-14: Easy 5 mi [easy run]
 - Tue 2026-12-15: Rest [rest]
 - Wed 2026-12-16: Easy 4 mi [easy run]
-- Thu 2026-12-17: Long 8.5 mi [long run]
+- Thu 2026-12-17: Long 7 mi [long run]
 - Fri 2026-12-18: Easy 4 mi + strides [easy run]
 - Sat 2026-12-19: Pickleball 2.5h [court sport]
 - Sun 2026-12-20: Pickleball 2.5h [court sport]
 
 #### Week 21 — 2026-12-21 to 2026-12-27
 
-Volume: 22.5 mi · Runs: 4 · Longest run: 9 mi
+Volume: 17 mi · Runs: 2 · Longest run: 13.1 mi
+Note: Christmas half: a one-off easy 13.1 in zone 2, not a new baseline. Run/walk is fine. Fuel every 40–45 min, carry water, stop for anything sharp or building. No running the day before or after.
 
-- Mon 2026-12-21: Easy 4 mi [easy run]
+- Mon 2026-12-21: Easy 4 mi + strides [easy run]
 - Tue 2026-12-22: Rest [rest]
-- Wed 2026-12-23: Easy 4.5 mi + strides [easy run]
-- Thu 2026-12-24: Long 9 mi [long run]
-- Fri 2026-12-25: Easy 5 mi [easy run]
+- Wed 2026-12-23: Rest [rest]
+- Thu 2026-12-24: Long 13.1 mi — easy half (HR <150) [long run]
+- Fri 2026-12-25: Rest [rest]
 - Sat 2026-12-26: Pickleball 2.5h [court sport]
 - Sun 2026-12-27: Pickleball 2.5h [court sport]
 
 #### Week 22 — 2026-12-28 to 2027-01-03
 
-Volume: 16 mi · Runs: 3 · Longest run: 7 mi
-Note: Cutback — drop to 3 days, recover well.
+Volume: 13 mi · Runs: 3 · Longest run: 5 mi
+Note: Cutback after the half — 3 days, short easy runs only, recover well.
 
-- Mon 2026-12-28: Easy 5 mi [easy run]
+- Mon 2026-12-28: Easy 4 mi [easy run]
 - Tue 2026-12-29: Rest [rest]
 - Wed 2026-12-30: Tennis/Badminton 2h [court sport]
-- Thu 2026-12-31: Long 7 mi [long run]
+- Thu 2026-12-31: Easy 5 mi [easy run]
 - Fri 2027-01-01: Easy 4 mi [easy run]
 - Sat 2027-01-02: Pickleball 2.5h [court sport]
 - Sun 2027-01-03: Pickleball 2.5h [court sport]
@@ -361,7 +363,7 @@ Volume: 24 mi · Runs: 4 · Longest run: 9.5 mi
 #### Week 25 — 2027-01-18 to 2027-01-24
 
 Volume: 25 mi · Runs: 4 · Longest run: 10 mi
-Note: First double-digit long run. Big milestone.
+Note: Double-digit long runs become the routine from here.
 
 - Mon 2027-01-18: Easy 4.5 mi [easy run]
 - Tue 2027-01-19: Rest [rest]
